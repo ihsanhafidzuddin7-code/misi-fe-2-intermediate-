@@ -1,0 +1,210 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #fffdf6;
+}
+
+header {
+  padding: 20px 80px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.orange {
+  color: #f36f21;
+}
+
+.yellow {
+  color: #f9b233;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.register-box {
+  width: 450px;
+  background: #fff;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.register-box h2 {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.register-box p {
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  margin: 10px 0 6px;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+}
+
+.phone {
+  display: flex;
+  gap: 10px;
+}
+
+.phone select {
+  width: 110px;
+}
+
+.phone input {
+  flex: 1;
+}
+
+.password {
+  position: relative;
+}
+
+.password i {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  color: #999;
+  cursor: pointer;
+}
+
+.forgot {
+  text-align: right;
+  margin: 10px 0 20px;
+}
+
+.forgot a {
+  text-decoration: none;
+  font-size: 13px;
+  color: #777;
+}
+
+.register-btn {
+  width: 100%;
+  padding: 13px;
+  background: #34c759;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.register-btn:hover {
+  background: #28b84d;
+}
+
+.login-btn {
+  display: block;
+  text-align: center;
+  padding: 13px;
+  border: 1px solid #34c759;
+  color: #34c759;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-bottom: 20px;
+}
+
+.divider {
+  text-align: center;
+  color: #999;
+  margin-bottom: 20px;
+}
+
+.google-btn {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.google-btn img {
+  width: 22px;
+}
+
+@media (max-width: 768px) {
+  header {
+    padding: 20px;
+  }
+
+  .register-box {
+    width: 100%;
+    padding: 25px;
+  }
+
+  .phone {
+    flex-direction: column;
+  }
+
+  .phone select {
+    width: 100%;
+  }
+}
+
+.login-link-btn {
+  display: block;
+  text-align: center;
+  padding: 13px;
+  border: 1px solid #34c759;
+  color: #34c759 !important;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-bottom: 20px;
+}
+.country-code {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  border: 1px solid #ddd;
+  border-radius: 8px;
+
+  padding: 0 10px;
+
+  background: white;
+}
+
+.country-code img {
+  width: 20px;
+  height: 15px;
+}
+
+.country-code select {
+  border: none;
+  outline: none;
+  background: transparent;
+  cursor: pointer;
+}

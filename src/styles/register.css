@@ -30,9 +30,9 @@ header {
   display: flex;
   justify-content: center;
   align-items: center;
+  margin-top: 70px;
   padding: 40px 20px;
 }
-
 .register-box {
   width: 450px;
   background: #fff;
